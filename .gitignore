@@ -1,0 +1,13 @@
+.venv/
+content
+__pycache__/
+.ruff_cache/
+.DS_Store
+# local data
+*.apk
+*.obb
+*.zip
+*.tsv
+School of HONK Charts
+keys_and_tempo.txt
+soh_overrides.json

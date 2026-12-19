@@ -1,0 +1,4 @@
+bleak
+mido
+numpy
+sounddevice
