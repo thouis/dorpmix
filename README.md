@@ -1,6 +1,6 @@
 # dorpmix
 
-Play DropMix cards from a physical board on macOS. Mixing rules follow
+Play DropMix cards from a physical board on macOS, or two boards at once in a shared mix. Mixing rules follow
 [OpenMix](https://github.com/unisasquatch/OpenMix) by unisasquatch; `scripts/cards.py` is a port of its
 `CardTables.cs`.
 
